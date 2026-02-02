@@ -157,10 +157,64 @@ cp .env.example .env
 Create a `.env` file:
 
 ```env
-# LLM Configuration
-ANTHROPIC_API_KEY=your_claude_api_key_here
-# or
-OPENAI_API_KEY=your_openai_api_key_here
+# ============================================
+# LLM Configuration (Groq API)
+# ============================================
+# Get your API key from: https://console.groq.com/
+LLM_API_KEY=your_groq_api_key_here
+LLM_MODEL=llama-3.1-8b-instant
+LLM_BASE_URL=https://api.groq.com/
+LLM_PROVIDER=groq
+
+# ============================================
+# Rate Limiting Configuration
+# ============================================
+# Maximum requests per minute
+LLM_RATE_LIMIT_PER_MINUTE=10
+
+# Total tokens to generate before cooldown
+LLM_TOKEN_LIMIT_BEFORE_COOLDOWN=33600
+
+# Seconds to wait after token limit is reached
+LLM_COOLDOWN_SECONDS=60
+
+# ============================================
+# File Upload Limits
+# ============================================
+MAX_FILE_SIZE_MB=100
+MAX_ROWS=1000000
+
+# ============================================
+# Sandbox Configuration
+# ============================================
+SANDBOX_TIMEOUT_SECONDS=30
+SANDBOX_MEMORY_LIMIT_MB=512
+
+# ============================================
+# Text-to-Speech (TTS) Configuration
+# ============================================
+# Local or self-hosted TTS service
+TTS_BASE_URL=http://localhost:4123
+TTS_VOICE_NAME=alloy
+TTS_EXAGGERATION=0.7
+TTS_CFG_WEIGHT=0.4
+TTS_TEMPERATURE=0.9
+
+# ============================================
+# Video Configuration
+# ============================================
+VIDEO_FPS=24
+VIDEO_RESOLUTION=1920x1080
+
+# ============================================
+# Directory Paths
+# ============================================
+UPLOADS_DIR=uploads
+CHARTS_DIR=charts
+TTS_DIR=tts
+VIDEO_DIR=video
+PROFILING_DIR=profiling
+SANDBOX_CODE_DIR=sandbox_code
 
 # Directories
 UPLOADS_DIR=./uploads
