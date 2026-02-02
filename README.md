@@ -460,7 +460,7 @@ services:
     ports:
       - "8000:8000"
     environment:
-      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY}
+      - LLM_API_KEY=${Groq_API_KEY}
     volumes:
       - ./data:/app/data
       - ./output:/app/output
