@@ -523,8 +523,6 @@ Charlie,92,90,88,3.7
 
 <div align="center">
 
-**Built with ❤️ using AI and Python**
-
 ⭐ Star this repo if you find it useful!
 
 </div>
