@@ -1,0 +1,58 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "GPA Distribution by Major",
+      "chart_type": "bar",
+      "columns": [
+        "Major",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "Average GPA across different majors"
+    },
+    {
+      "id": "insight_2",
+      "title": "Age Distribution",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "aggregation": "count",
+      "description": "Frequency distribution of ages among students"
+    },
+    {
+      "id": "insight_3",
+      "title": "GPA by Year",
+      "chart_type": "line",
+      "columns": [
+        "Year",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "Average GPA across different years"
+    },
+    {
+      "id": "insight_4",
+      "title": "Credits Completed by Gender",
+      "chart_type": "bar",
+      "columns": [
+        "Gender",
+        "CreditsCompleted"
+      ],
+      "aggregation": "sum",
+      "description": "Total credits completed by students of different genders"
+    },
+    {
+      "id": "insight_5",
+      "title": "Student Distribution by Age and Gender",
+      "chart_type": "scatter",
+      "columns": [
+        "Age",
+        "Gender"
+      ],
+      "aggregation": "count",
+      "description": "Frequency of students across different ages and genders"
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Distribution of Student Age",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "description": "The histogram shows the distribution of student ages in the dataset."
+    },
+    {
+      "id": "insight_2",
+      "title": "Student GPA by Major",
+      "chart_type": "box",
+      "columns": [
+        "Major",
+        "GPA"
+      ],
+      "description": "The box plot compares the distribution of GPAs across different majors."
+    },
+    {
+      "id": "insight_3",
+      "title": "Credits Completed by Year",
+      "chart_type": "bar",
+      "columns": [
+        "Year",
+        "CreditsCompleted"
+      ],
+      "aggregation": "mean",
+      "description": "The bar chart shows the average credits completed by students in each year."
+    },
+    {
+      "id": "insight_4",
+      "title": "Student Distribution by Gender and Major",
+      "chart_type": "heatmap",
+      "columns": [
+        "Gender",
+        "Major"
+      ],
+      "description": "The heatmap shows the distribution of students across different genders and majors."
+    },
+    {
+      "id": "insight_5",
+      "title": "Average GPA by Age Group",
+      "chart_type": "line",
+      "columns": [
+        "Age",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "The line chart shows the average GPA of students across different age groups."
+    }
+  ]
+}

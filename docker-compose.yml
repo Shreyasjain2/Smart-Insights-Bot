@@ -1,0 +1,27 @@
+version: '3.8'
+
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./backend:/app/backend
+      - ./uploads:/app/uploads
+      - ./charts:/app/charts
+      - ./tts:/app/tts
+      - ./video:/app/video
+    environment:
+      - PYTHONPATH=/app
+    command: uvicorn backend.main:app --host 0.0.0.0 --port 8000 --reload
+
+  sandbox:
+    build:
+      context: .
+      dockerfile: Dockerfile.sandbox
+    volumes:
+      - ./charts:/app/charts
+      - ./sandbox_code:/app/sandbox_code
+    environment:
+      - PYTHONPATH=/app
+    # This container runs code execution tasks

@@ -1,0 +1,54 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Distribution of GPAs across students",
+      "chart_type": "histogram",
+      "columns": [
+        "GPA"
+      ],
+      "description": "Understand the distribution of GPAs across all students"
+    },
+    {
+      "id": "insight_2",
+      "title": "Average GPA by Major",
+      "chart_type": "bar",
+      "columns": [
+        "Major",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "Compare the average GPAs across different majors"
+    },
+    {
+      "id": "insight_3",
+      "title": "Age distribution across students",
+      "chart_type": "box",
+      "columns": [
+        "Age"
+      ],
+      "description": "Understand the age distribution across all students"
+    },
+    {
+      "id": "insight_4",
+      "title": "Credits completed by Age",
+      "chart_type": "scatter",
+      "columns": [
+        "Age",
+        "CreditsCompleted"
+      ],
+      "description": "Analyze the relationship between age and credits completed"
+    },
+    {
+      "id": "insight_5",
+      "title": "Student distribution across Majors and Years",
+      "chart_type": "heatmap",
+      "columns": [
+        "Major",
+        "Year",
+        "StudentID"
+      ],
+      "description": "Understand the student distribution across different majors and years"
+    }
+  ]
+}

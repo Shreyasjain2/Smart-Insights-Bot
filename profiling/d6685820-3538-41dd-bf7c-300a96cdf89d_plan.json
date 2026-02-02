@@ -1,0 +1,58 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Distribution of Student Age",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "aggregation": "count",
+      "description": "This chart shows the distribution of student ages, providing an understanding of the age range of the student population."
+    },
+    {
+      "id": "insight_2",
+      "title": "Average GPA by Major",
+      "chart_type": "bar",
+      "columns": [
+        "Major",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "This chart compares the average GPA of students across different majors, highlighting the academic performance of students in each major."
+    },
+    {
+      "id": "insight_3",
+      "title": "Student Credit Completion by Year",
+      "chart_type": "line",
+      "columns": [
+        "Year",
+        "CreditsCompleted"
+      ],
+      "aggregation": "sum",
+      "description": "This chart shows the total credits completed by students in each year, providing a trend analysis of student progress over time."
+    },
+    {
+      "id": "insight_4",
+      "title": "Student Distribution by Age and Gender",
+      "chart_type": "scatter",
+      "columns": [
+        "Age",
+        "Gender"
+      ],
+      "aggregation": "count",
+      "description": "This chart displays the distribution of students by age and gender, allowing for an examination of the relationship between age, gender, and student population."
+    },
+    {
+      "id": "insight_5",
+      "title": "Major Enrolment by Year",
+      "chart_type": "bar",
+      "columns": [
+        "Year",
+        "Major"
+      ],
+      "aggregation": "count",
+      "description": "This chart shows the number of students enrolled in each major in each year, providing a snapshot of the changing landscape of student enrolment over time."
+    }
+  ]
+}

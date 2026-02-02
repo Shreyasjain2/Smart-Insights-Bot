@@ -1,0 +1,89 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Distribution of Student Ages",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "aggregation": "count",
+      "description": "Shows the distribution of student ages"
+    },
+    {
+      "id": "insight_2",
+      "title": "GPA Distribution by Major",
+      "chart_type": "box",
+      "columns": [
+        "Major",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "Compares the average GPA across different majors"
+    },
+    {
+      "id": "insight_3",
+      "title": "Credits Completed Over Time",
+      "chart_type": "line",
+      "columns": [
+        "Year",
+        "CreditsCompleted"
+      ],
+      "aggregation": "mean",
+      "description": "Shows the average credits completed by students over the years"
+    },
+    {
+      "id": "insight_4",
+      "title": "Student Distribution by Gender",
+      "chart_type": "pie",
+      "columns": [
+        "Gender"
+      ],
+      "aggregation": "count",
+      "description": "Displays the proportion of students by gender"
+    },
+    {
+      "id": "insight_5",
+      "title": "Average GPA by Age Group",
+      "chart_type": "bar",
+      "columns": [
+        "Age",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "Compares the average GPA across different age groups"
+    },
+    {
+      "id": "insight_6",
+      "title": "Major Distribution",
+      "chart_type": "bar",
+      "columns": [
+        "Major"
+      ],
+      "aggregation": "count",
+      "description": "Displays the count of students by major"
+    },
+    {
+      "id": "insight_7",
+      "title": "Yearly GPA Trend",
+      "chart_type": "area",
+      "columns": [
+        "Year",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "Shows the average GPA trend over the years"
+    },
+    {
+      "id": "insight_8",
+      "title": "Credits Completed by GPA",
+      "chart_type": "scatter",
+      "columns": [
+        "GPA",
+        "CreditsCompleted"
+      ],
+      "aggregation": "count",
+      "description": "Visualizes the relationship between GPA and credits completed"
+    }
+  ]
+}

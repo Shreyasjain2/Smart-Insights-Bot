@@ -1,0 +1,91 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Student Demographics Distribution",
+      "chart_type": "bar",
+      "columns": [
+        "Gender",
+        "Major",
+        "Year"
+      ],
+      "aggregation": "count",
+      "description": "This chart shows the distribution of student demographics."
+    },
+    {
+      "id": "insight_2",
+      "title": "Age Distribution",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "aggregation": "count",
+      "description": "This chart shows the age distribution of students."
+    },
+    {
+      "id": "insight_3",
+      "title": "GPA Distribution",
+      "chart_type": "box",
+      "columns": [
+        "GPA"
+      ],
+      "aggregation": "count",
+      "description": "This chart shows the distribution of GPAs across students."
+    },
+    {
+      "id": "insight_4",
+      "title": "Credits Completed by GPA",
+      "chart_type": "scatter",
+      "columns": [
+        "GPA",
+        "CreditsCompleted"
+      ],
+      "aggregation": "mean",
+      "description": "This chart shows the relationship between GPA and credits completed by students."
+    },
+    {
+      "id": "insight_5",
+      "title": "Major Distribution by GPA",
+      "chart_type": "heatmap",
+      "columns": [
+        "Major",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "This chart shows the distribution of majors by GPA."
+    },
+    {
+      "id": "insight_6",
+      "title": "Student ID Distribution by Age",
+      "chart_type": "pie",
+      "columns": [
+        "StudentID",
+        "Age"
+      ],
+      "aggregation": "count",
+      "description": "This chart shows the distribution of student IDs by age."
+    },
+    {
+      "id": "insight_7",
+      "title": "Age Distribution by Gender",
+      "chart_type": "violin",
+      "columns": [
+        "Age",
+        "Gender"
+      ],
+      "aggregation": "mean",
+      "description": "This chart shows the distribution of age by gender."
+    },
+    {
+      "id": "insight_8",
+      "title": "Credits Completed by Major",
+      "chart_type": "bar",
+      "columns": [
+        "Major",
+        "CreditsCompleted"
+      ],
+      "aggregation": "mean",
+      "description": "This chart shows the average credits completed by major."
+    }
+  ]
+}

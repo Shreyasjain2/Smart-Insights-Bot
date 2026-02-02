@@ -1,0 +1,57 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Distribution of GPA by Major",
+      "chart_type": "box",
+      "columns": [
+        "GPA",
+        "Major"
+      ],
+      "aggregation": null,
+      "description": "This chart shows the distribution of GPA for each major, providing a visual representation of the central tendency and variability of GPA for each major."
+    },
+    {
+      "id": "insight_2",
+      "title": "Average Credits Completed by Age",
+      "chart_type": "line",
+      "columns": [
+        "Age",
+        "CreditsCompleted"
+      ],
+      "aggregation": "mean",
+      "description": "This chart shows the average credits completed by age, providing a visual representation of how credits completed change across different age groups."
+    },
+    {
+      "id": "insight_3",
+      "title": "Student Enrollment by Year",
+      "chart_type": "bar",
+      "columns": [
+        "Year"
+      ],
+      "aggregation": "count",
+      "description": "This chart shows the total number of students enrolled by year, providing a visual representation of student enrollment trends over time."
+    },
+    {
+      "id": "insight_4",
+      "title": "Distribution of Age",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "aggregation": null,
+      "description": "This chart shows the distribution of age, providing a visual representation of the central tendency and variability of age in the dataset."
+    },
+    {
+      "id": "insight_5",
+      "title": "Student Demographics",
+      "chart_type": "pie",
+      "columns": [
+        "Gender",
+        "Major"
+      ],
+      "aggregation": "count",
+      "description": "This chart shows the distribution of students by gender and major, providing a visual representation of the demographics of the student population."
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Student Distribution by Age",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "description": "Distribution of students by age"
+    },
+    {
+      "id": "insight_2",
+      "title": "Most Popular Majors",
+      "chart_type": "bar",
+      "columns": [
+        "Major"
+      ],
+      "aggregation": "count",
+      "description": "Number of students per major"
+    },
+    {
+      "id": "insight_3",
+      "title": "Student GPA Distribution",
+      "chart_type": "histogram",
+      "columns": [
+        "GPA"
+      ],
+      "description": "Distribution of students by GPA"
+    },
+    {
+      "id": "insight_4",
+      "title": "Age vs GPA Relationship",
+      "chart_type": "scatter",
+      "columns": [
+        "Age",
+        "GPA"
+      ],
+      "description": "Relationship between age and GPA"
+    },
+    {
+      "id": "insight_5",
+      "title": "Credits Completed Distribution",
+      "chart_type": "histogram",
+      "columns": [
+        "CreditsCompleted"
+      ],
+      "description": "Distribution of students by credits completed"
+    },
+    {
+      "id": "insight_6",
+      "title": "Student Distribution by Year",
+      "chart_type": "bar",
+      "columns": [
+        "Year"
+      ],
+      "aggregation": "count",
+      "description": "Number of students per year"
+    },
+    {
+      "id": "insight_7",
+      "title": "GPA by Major",
+      "chart_type": "box",
+      "columns": [
+        "Major",
+        "GPA"
+      ],
+      "description": "Distribution of GPA by major"
+    },
+    {
+      "id": "insight_8",
+      "title": "Student Distribution by Gender",
+      "chart_type": "pie",
+      "columns": [
+        "Gender"
+      ],
+      "description": "Distribution of students by gender"
+    }
+  ]
+}

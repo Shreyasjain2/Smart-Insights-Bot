@@ -1,0 +1,184 @@
+{
+  "num_rows": 100,
+  "num_columns": 8,
+  "columns": [
+    {
+      "name": "StudentID",
+      "dtype": "object",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 100,
+      "role": "categorical"
+    },
+    {
+      "name": "Name",
+      "dtype": "object",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 80,
+      "role": "categorical"
+    },
+    {
+      "name": "Age",
+      "dtype": "int64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 7,
+      "role": "numerical",
+      "min": 18.0,
+      "max": 24.0,
+      "mean": 20.93,
+      "std": 1.924089709998266
+    },
+    {
+      "name": "Gender",
+      "dtype": "object",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 3,
+      "role": "categorical"
+    },
+    {
+      "name": "Major",
+      "dtype": "object",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 6,
+      "role": "categorical"
+    },
+    {
+      "name": "Year",
+      "dtype": "object",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 4,
+      "role": "categorical"
+    },
+    {
+      "name": "GPA",
+      "dtype": "float64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 88,
+      "role": "numerical",
+      "min": 5.13,
+      "max": 9.97,
+      "mean": 7.591600000000001,
+      "std": 1.4238401056525436
+    },
+    {
+      "name": "CreditsCompleted",
+      "dtype": "int64",
+      "null_count": 0,
+      "null_percentage": 0.0,
+      "unique_count": 70,
+      "role": "numerical",
+      "min": 0.0,
+      "max": 120.0,
+      "mean": 57.54,
+      "std": 33.850658349684586
+    }
+  ],
+  "sample_rows": [
+    {
+      "StudentID": "N2001",
+      "Name": "Harsh Aggarwal",
+      "Age": "20",
+      "Gender": "Female",
+      "Major": "Computer Science",
+      "Year": "Senior",
+      "GPA": "7.47",
+      "CreditsCompleted": "109"
+    },
+    {
+      "StudentID": "N2002",
+      "Name": "Harsh Bora",
+      "Age": "23",
+      "Gender": "Male",
+      "Major": "Economics",
+      "Year": "Senior",
+      "GPA": "9.45",
+      "CreditsCompleted": "78"
+    },
+    {
+      "StudentID": "N2003",
+      "Name": "Naman Shetty",
+      "Age": "23",
+      "Gender": "Other",
+      "Major": "Economics",
+      "Year": "Junior",
+      "GPA": "5.33",
+      "CreditsCompleted": "27"
+    },
+    {
+      "StudentID": "N2004",
+      "Name": "Ritika Kapoor",
+      "Age": "18",
+      "Gender": "Other",
+      "Major": "Business",
+      "Year": "Junior",
+      "GPA": "9.73",
+      "CreditsCompleted": "93"
+    },
+    {
+      "StudentID": "N2005",
+      "Name": "Ira Saxena",
+      "Age": "19",
+      "Gender": "Female",
+      "Major": "Computer Science",
+      "Year": "Senior",
+      "GPA": "8.92",
+      "CreditsCompleted": "35"
+    },
+    {
+      "StudentID": "N2006",
+      "Name": "Farhan Kulkarni",
+      "Age": "23",
+      "Gender": "Other",
+      "Major": "Biology",
+      "Year": "Sophomore",
+      "GPA": "8.92",
+      "CreditsCompleted": "64"
+    },
+    {
+      "StudentID": "N2007",
+      "Name": "Roshni Mukherjee",
+      "Age": "21",
+      "Gender": "Female",
+      "Major": "Electrical Engineering",
+      "Year": "Junior",
+      "GPA": "6.53",
+      "CreditsCompleted": "116"
+    },
+    {
+      "StudentID": "N2008",
+      "Name": "Kiran Chatterjee",
+      "Age": "22",
+      "Gender": "Female",
+      "Major": "Business",
+      "Year": "Freshman",
+      "GPA": "8.63",
+      "CreditsCompleted": "34"
+    },
+    {
+      "StudentID": "N2009",
+      "Name": "Tanya Kapoor",
+      "Age": "20",
+      "Gender": "Other",
+      "Major": "Economics",
+      "Year": "Senior",
+      "GPA": "7.79",
+      "CreditsCompleted": "42"
+    },
+    {
+      "StudentID": "N2010",
+      "Name": "Rehan Ghosh",
+      "Age": "18",
+      "Gender": "Other",
+      "Major": "Electrical Engineering",
+      "Year": "Freshman",
+      "GPA": "9.37",
+      "CreditsCompleted": "94"
+    }
+  ]
+}

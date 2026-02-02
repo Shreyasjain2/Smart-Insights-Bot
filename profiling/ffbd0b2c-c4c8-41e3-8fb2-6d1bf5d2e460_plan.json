@@ -1,0 +1,61 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Student Distribution by Major",
+      "chart_type": "bar",
+      "columns": [
+        "Major",
+        "StudentID"
+      ],
+      "aggregation": "count",
+      "description": "This chart shows the distribution of students across different majors, providing an overview of student enrollment."
+    },
+    {
+      "id": "insight_2",
+      "title": "Student GPA Distribution by Age",
+      "chart_type": "box",
+      "columns": [
+        "Age",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "This chart provides a comparison of student GPAs across different age groups, revealing potential trends in academic performance."
+    },
+    {
+      "id": "insight_3",
+      "title": "Student Credits Completed by Year",
+      "chart_type": "line",
+      "columns": [
+        "Year",
+        "CreditsCompleted"
+      ],
+      "aggregation": "sum",
+      "description": "This chart shows the cumulative credits completed by students across different years, offering insights into student progress and retention."
+    },
+    {
+      "id": "insight_4",
+      "title": "Student Demographics by Gender",
+      "chart_type": "bar",
+      "columns": [
+        "Gender",
+        "StudentID",
+        "Age",
+        "GPA"
+      ],
+      "aggregation": "count",
+      "description": "This chart provides a breakdown of student demographics (age and GPA) by gender, highlighting potential differences in student characteristics."
+    },
+    {
+      "id": "insight_5",
+      "title": "Student GPA vs. Credits Completed",
+      "chart_type": "scatter",
+      "columns": [
+        "GPA",
+        "CreditsCompleted"
+      ],
+      "aggregation": "mean",
+      "description": "This chart examines the relationship between student GPA and credits completed, offering insights into potential predictors of academic success."
+    }
+  ]
+}

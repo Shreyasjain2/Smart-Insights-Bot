@@ -1,0 +1,56 @@
+{
+  "insights": [
+    {
+      "id": "insight_2",
+      "title": "Student Age Distribution",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "aggregation": "count",
+      "description": "This chart shows the distribution of student ages."
+    },
+    {
+      "id": "insight_3",
+      "title": "Student GPA Distribution",
+      "chart_type": "box",
+      "columns": [
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "This chart shows the distribution of student GPAs."
+    },
+    {
+      "id": "insight_4",
+      "title": "Number of Credits Completed by Students",
+      "chart_type": "histogram",
+      "columns": [
+        "CreditsCompleted"
+      ],
+      "aggregation": "count",
+      "description": "This chart shows the number of credits completed by students."
+    },
+    {
+      "id": "insight_5",
+      "title": "GPA by Major",
+      "chart_type": "box",
+      "columns": [
+        "Major",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "This chart shows the average GPA for each major."
+    },
+    {
+      "id": "insight_8",
+      "title": "Student Age vs. GPA",
+      "chart_type": "scatter",
+      "columns": [
+        "Age",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "This chart shows the relationship between student age and GPA."
+    }
+  ]
+}

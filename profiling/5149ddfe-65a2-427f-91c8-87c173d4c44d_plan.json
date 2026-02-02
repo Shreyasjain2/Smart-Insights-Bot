@@ -1,0 +1,80 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Distribution of Students by Age",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "aggregation": "count",
+      "description": "Visualize the distribution of students by age, providing a general idea of the age range."
+    },
+    {
+      "id": "insight_2",
+      "title": "GPA Distribution by Major",
+      "chart_type": "box",
+      "columns": [
+        "Major",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "Visualize the GPA distribution for each major, highlighting the average GPA for each major."
+    },
+    {
+      "id": "insight_3",
+      "title": "Student Count by Year and Major",
+      "chart_type": "heatmap",
+      "columns": [
+        "Year",
+        "Major"
+      ],
+      "aggregation": "count",
+      "description": "Visualize the student count for each year and major, providing insights into enrollment patterns."
+    },
+    {
+      "id": "insight_4",
+      "title": "Average GPA by Gender",
+      "chart_type": "bar",
+      "columns": [
+        "Gender",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "Visualize the average GPA for each gender, highlighting potential differences."
+    },
+    {
+      "id": "insight_5",
+      "title": "Credits Completed Distribution by Age",
+      "chart_type": "violin",
+      "columns": [
+        "Age",
+        "CreditsCompleted"
+      ],
+      "aggregation": "mean",
+      "description": "Visualize the distribution of credits completed for each age group, providing insights into academic progress."
+    },
+    {
+      "id": "insight_6",
+      "title": "Student Count by Major and Gender",
+      "chart_type": "pie",
+      "columns": [
+        "Major",
+        "Gender"
+      ],
+      "aggregation": "count",
+      "description": "Visualize the student count for each major and gender, providing insights into student demographics."
+    },
+    {
+      "id": "insight_7",
+      "title": "Average GPA by Credits Completed",
+      "chart_type": "scatter",
+      "columns": [
+        "CreditsCompleted",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "Visualize the relationship between average GPA and credits completed, highlighting potential correlations."
+    }
+  ]
+}

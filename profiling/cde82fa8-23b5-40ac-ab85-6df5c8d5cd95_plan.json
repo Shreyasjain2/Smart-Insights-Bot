@@ -1,0 +1,44 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Student Age Distribution",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "description": "Age distribution of students"
+    },
+    {
+      "id": "insight_2",
+      "title": "GPA Distribution by Major",
+      "chart_type": "box",
+      "columns": [
+        "Major",
+        "GPA"
+      ],
+      "description": "Distribution of GPAs for each major"
+    },
+    {
+      "id": "insight_3",
+      "title": "Credits Completed by Year",
+      "chart_type": "bar",
+      "columns": [
+        "Year",
+        "CreditsCompleted"
+      ],
+      "aggregation": "mean",
+      "description": "Average credits completed per year"
+    },
+    {
+      "id": "insight_4",
+      "title": "Student Distribution by Gender and Major",
+      "chart_type": "heatmap",
+      "columns": [
+        "Gender",
+        "Major"
+      ],
+      "description": "Distribution of students by gender and major"
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Distribution of Students by Age",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "description": "Visualize the distribution of students across different age groups"
+    },
+    {
+      "id": "insight_2",
+      "title": "GPA Distribution by Major",
+      "chart_type": "box",
+      "columns": [
+        "GPA",
+        "Major"
+      ],
+      "aggregation": "mean",
+      "description": "Compare the GPA distribution for different majors"
+    },
+    {
+      "id": "insight_3",
+      "title": "Number of Credits Completed by Age Group",
+      "chart_type": "bar",
+      "columns": [
+        "Age",
+        "CreditsCompleted"
+      ],
+      "aggregation": "count",
+      "description": "Analyze the relationship between age and credits completed"
+    },
+    {
+      "id": "insight_4",
+      "title": "GPA by Gender",
+      "chart_type": "box",
+      "columns": [
+        "GPA",
+        "Gender"
+      ],
+      "aggregation": "mean",
+      "description": "Compare the GPA distribution for different genders"
+    },
+    {
+      "id": "insight_5",
+      "title": "Yearly Credits Completed",
+      "chart_type": "line",
+      "columns": [
+        "Year",
+        "CreditsCompleted"
+      ],
+      "aggregation": "mean",
+      "description": "Visualize the average credits completed per year"
+    },
+    {
+      "id": "insight_6",
+      "title": "Student Distribution by Major",
+      "chart_type": "pie",
+      "columns": [
+        "Major"
+      ],
+      "description": "Visualize the proportion of students across different majors"
+    },
+    {
+      "id": "insight_7",
+      "title": "GPA Correlation",
+      "chart_type": "scatter",
+      "columns": [
+        "Age",
+        "GPA"
+      ],
+      "description": "Explore the correlation between age and GPA"
+    },
+    {
+      "id": "insight_8",
+      "title": "Student Demographics",
+      "chart_type": "heatmap",
+      "columns": [
+        "StudentID",
+        "Age",
+        "Gender",
+        "Major"
+      ],
+      "description": "Visualize the distribution of student demographics"
+    }
+  ]
+}

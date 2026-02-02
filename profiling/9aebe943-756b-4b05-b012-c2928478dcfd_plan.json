@@ -1,0 +1,73 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Distribution of Student Ages",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "description": "Visualize the distribution of student ages."
+    },
+    {
+      "id": "insight_2",
+      "title": "GPA Distribution by Student ID",
+      "chart_type": "scatter",
+      "columns": [
+        "StudentID",
+        "GPA"
+      ],
+      "description": "Examine the relationship between student IDs and GPAs."
+    },
+    {
+      "id": "insight_3",
+      "title": "Top 5 Most Popular Majors",
+      "chart_type": "bar",
+      "columns": [
+        "Major"
+      ],
+      "aggregation": "count",
+      "description": "Identify the most popular majors among students."
+    },
+    {
+      "id": "insight_4",
+      "title": "GPA by Age Group",
+      "chart_type": "violin",
+      "columns": [
+        "Age",
+        "GPA"
+      ],
+      "description": "Visualize the distribution of GPAs across different age groups."
+    },
+    {
+      "id": "insight_5",
+      "title": "Credits Completed by Year",
+      "chart_type": "bar",
+      "columns": [
+        "Year"
+      ],
+      "aggregation": "mean",
+      "description": "Examine the average credits completed by year."
+    },
+    {
+      "id": "insight_6",
+      "title": "GPA by Gender",
+      "chart_type": "box",
+      "columns": [
+        "Gender",
+        "GPA"
+      ],
+      "description": "Compare the GPAs of male and female students."
+    },
+    {
+      "id": "insight_7",
+      "title": "Top 3 Most Popular Years",
+      "chart_type": "pie",
+      "columns": [
+        "Year"
+      ],
+      "aggregation": "count",
+      "description": "Identify the most popular years among students."
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Distribution of Student IDs",
+      "chart_type": "bar",
+      "columns": [
+        "StudentID"
+      ],
+      "description": "Shows the distribution of unique Student IDs."
+    },
+    {
+      "id": "insight_2",
+      "title": "Top 5 Most Common Names",
+      "chart_type": "bar",
+      "columns": [
+        "Name",
+        "StudentID"
+      ],
+      "aggregation": "count",
+      "description": "Identifies the top 5 most common names among students."
+    },
+    {
+      "id": "insight_3",
+      "title": "Age Distribution",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "description": "Visualizes the distribution of student ages."
+    },
+    {
+      "id": "insight_4",
+      "title": "GPA Distribution",
+      "chart_type": "histogram",
+      "columns": [
+        "GPA"
+      ],
+      "description": "Shows the distribution of student GPAs."
+    },
+    {
+      "id": "insight_5",
+      "title": "Credits Completed by Major",
+      "chart_type": "bar",
+      "columns": [
+        "Major",
+        "CreditsCompleted"
+      ],
+      "aggregation": "mean",
+      "description": "Compares the average credits completed by students from different majors."
+    },
+    {
+      "id": "insight_6",
+      "title": "GPA by Gender",
+      "chart_type": "box",
+      "columns": [
+        "Gender",
+        "GPA"
+      ],
+      "description": "Compares the GPAs of students from different genders."
+    },
+    {
+      "id": "insight_7",
+      "title": "Major Distribution by Year",
+      "chart_type": "heatmap",
+      "columns": [
+        "Year",
+        "Major"
+      ],
+      "description": "Visualizes the distribution of students by major and year."
+    },
+    {
+      "id": "insight_8",
+      "title": "Age vs. GPA",
+      "chart_type": "scatter",
+      "columns": [
+        "Age",
+        "GPA"
+      ],
+      "description": "Examines the relationship between student age and GPA."
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "insights": [
+    {
+      "id": "insight_1",
+      "title": "Student Distribution by Major",
+      "chart_type": "bar",
+      "columns": [
+        "Major",
+        "Name"
+      ],
+      "aggregation": "count",
+      "description": "This chart shows the distribution of students across different majors."
+    },
+    {
+      "id": "insight_2",
+      "title": "GPA vs Credits Completed",
+      "chart_type": "scatter",
+      "columns": [
+        "GPA",
+        "CreditsCompleted"
+      ],
+      "aggregation": "none",
+      "description": "This chart displays the relationship between GPA and credits completed by students."
+    },
+    {
+      "id": "insight_3",
+      "title": "Age Distribution",
+      "chart_type": "histogram",
+      "columns": [
+        "Age"
+      ],
+      "aggregation": "none",
+      "description": "This chart shows the distribution of student ages."
+    },
+    {
+      "id": "insight_4",
+      "title": "GPA by Year",
+      "chart_type": "violin",
+      "columns": [
+        "Year",
+        "GPA"
+      ],
+      "aggregation": "mean",
+      "description": "This chart displays the mean GPA of students across different years."
+    },
+    {
+      "id": "insight_5",
+      "title": "Student Count by Gender",
+      "chart_type": "pie",
+      "columns": [
+        "Gender",
+        "Name"
+      ],
+      "aggregation": "count",
+      "description": "This chart shows the count of students by gender."
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Data files
+uploads/*
+!uploads/.gitkeep
+*.csv
+*.xlsx
+*.sqlite
+*.sql
+
+# Generated files
+charts/*
+!charts/.gitkeep
+tts/*
+!tts/.gitkeep
+video/*
+!video/.gitkeep
+sandbox_code/*
+!sandbox_code/.gitkeep
+
+# Environment
+.env
+.env.local
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db
